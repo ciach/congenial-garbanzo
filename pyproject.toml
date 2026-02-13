@@ -1,0 +1,20 @@
+[project]
+name = "local-lector"
+version = "0.1.0"
+description = "Local-only text lector powered by Coqui TTS"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+  "TTS>=0.22.0,<0.23.0",
+  "rich>=13.7.0,<14.0.0",
+]
+
+[project.scripts]
+local-lector = "local_lector.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.24.2"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
